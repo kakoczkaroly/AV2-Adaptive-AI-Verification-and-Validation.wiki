@@ -1,0 +1,27 @@
+# AV² | Adaptive AI Verification & Validation
+
+**Can you trust a green build if the code and the tests that approve it changed together?** AV² adds an independent assurance strand to the development process you already have. It applies whether a human, an AI agent, or both write the code. The same signal starts both strands: delivery works out what to change; QA challenges the proposal and says what would count as proof. They exchange feedback throughout the turn and meet at the release decision.
+
+![AV² double helix: delivery and independent QA run together; every completed turn ends at a release boundary](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/main/demos/av2-double-helix.svg?raw=true)
+
+**One completed turn is one release increment, not a chain of six phases.** Within each turn the team challenges the proposal, defines a small change, implements and checks it in parallel, decides whether to release, and observes the result. A failed attempt stays in the same turn. Observation from earlier releases can inform several turns already in progress.
+
+## Read the handbook
+
+| Page | Start here if… |
+| --- | --- |
+| [The Double Helix](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki/The-Double-Helix) | You want the model, the verification and validation checkpoints, and a worked example. |
+| [Independent QA](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki/Independent-QA) | You want to prevent false greens, protect regression coverage, and evolve QA safely. |
+| [Adoption Playbook](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki/Adoption-Playbook) | Your team already ships software but QA still runs mostly after development. |
+| [Architecture and Integrations](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki/Architecture-and-Integrations) | You want to wire existing tools, agents, evidence and release controls together. |
+| [Run the Prototype](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki/Run-the-Prototype) | You want a small, reproducible local demo that includes failing cases. |
+
+## Prototype status
+
+The repository runs a local policy and evidence evaluator, QA-suite replay, and a CDEvents adapter experiment. These are reproducible examples, not a production deployment system. Live AI evaluation, authenticated production connectors and enforcement in a real CI/CD pipeline are not shipped by this prototype.
+
+- [Repository docs](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/main/docs/README.md) are the versioned technical reference. The Wiki explains how the pieces fit together.
+- [Visual demos](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/main/demos/README.md) show both several release turns and the detail inside a single turn.
+- [Open RFC and debate](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/issues/2): bring a false-green scenario, a missing signal, or a counterexample that the model should handle.
+
+*Open RFC by Károly Kakocz.*
