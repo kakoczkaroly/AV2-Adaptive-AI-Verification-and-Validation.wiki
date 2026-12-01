@@ -15,10 +15,11 @@
 | [Adoption Playbook](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki/Adoption-Playbook) | Your team already ships software but QA still runs mostly after development. |
 | [Architecture and Integrations](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki/Architecture-and-Integrations) | You want to wire existing tools, agents, evidence and release controls together. |
 | [Run the Prototype](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki/Run-the-Prototype) | You want a small, reproducible local demo that includes failing cases. |
+| [PR Evidence Summary](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki/PR-Evidence-Summary) | You want to distinguish reviewed proof, justified omissions, and stale or irrelevant green results. |
 
 ## Prototype status
 
-The repository runs a local policy and evidence evaluator, QA-suite replay, and a CDEvents adapter experiment. These are reproducible examples, not a production deployment system. Live AI evaluation, authenticated production connectors and enforcement in a real CI/CD pipeline are not shipped by this prototype.
+The repository runs a local policy and evidence evaluator, QA-suite replay, and a CDEvents adapter experiment. These are reproducible examples, not a production deployment system. The PR evidence summary on main adds a read-only, criterion-by-criterion view for current CI runs. Live AI evaluation, authenticated production connectors and enforcement in a real CI/CD pipeline are not shipped by this prototype.
 
 - [Repository docs](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/main/docs/README.md) are the versioned technical reference. The Wiki explains how the pieces fit together.
 - [Visual demos](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/main/demos/README.md) show both several release turns and the detail inside a single turn.
