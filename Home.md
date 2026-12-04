@@ -26,3 +26,7 @@ The repository runs a local policy and evidence evaluator, QA-suite replay, and 
 - [Open RFC and debate](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/issues/2): bring a false-green scenario, a missing signal, or a counterexample that the model should handle.
 
 *Open RFC by Károly Kakocz.*
+
+## Optional mutation-testing pilot
+
+[Try optional mutation testing](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki/Optional-Mutation-Testing). See which green tests miss a booking fault, and compare the same AV² report with and without StrykerJS. This is a local advisory example, not release enforcement.
