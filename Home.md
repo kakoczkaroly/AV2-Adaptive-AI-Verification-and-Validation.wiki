@@ -30,3 +30,8 @@ The repository runs a local policy and evidence evaluator, QA-suite replay, and 
 ## Optional mutation-testing pilot
 
 [Try optional mutation testing](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki/Optional-Mutation-Testing). See which green tests miss a booking fault, and compare the same AV² report with and without StrykerJS. This is a local advisory example, not release enforcement.
+
+
+## Provider connections
+
+[Integration previews and pilot evidence](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki/Provider-Integration-Previews) explain what was actually tested in GitHub Actions and Azure DevOps and what remains fixture-only for Jira/Xray. The setup is advisory and does not change release authority. Follow the [interactive architecture](https://kakoczkaroly.github.io/AV2-Adaptive-AI-Verification-and-Validation/architecture-hu.html) to see where each provider fits.
