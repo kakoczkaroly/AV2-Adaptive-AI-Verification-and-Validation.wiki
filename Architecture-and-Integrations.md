@@ -19,3 +19,7 @@ For a real pipeline require authenticated producer identity, immutable artifact 
 The offline adapter reads a test-suite-finished event plus an AV²-specific evidence extension and checks the reported run and artifact. Green status with stale or missing evidence holds. The extension is not a CDEvents standard or a conformance claim, and this prototype has no broker or production credentials.
 
 [Architecture](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/main/docs/ARCHITECTURE.md) · [Integration and permissions](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/main/docs/INTEGRATIONS.md) · [CDEvents experiment](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/main/docs/CDEVENTS-EXPERIMENT.md) · [Wiki home](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki)
+
+## Public provider adapters and interactive architecture
+
+[Follow the animated evidence chain](https://kakoczkaroly.github.io/AV2-Adaptive-AI-Verification-and-Validation/architecture-hu.html). The provider adapter supplies an observation, while the existing core evaluates the exact candidate and reviewed assertion. The [provider integration previews](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki/Provider-Integration-Previews) explain the separate evidence levels: hosted private GitHub and Azure observations, fixture-only Jira/Xray support, and no deployment authority.
