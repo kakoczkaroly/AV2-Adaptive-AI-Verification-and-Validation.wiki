@@ -34,3 +34,8 @@ This is a **KAG-inspired trace of explicit links**, not an OpenSPG integration, 
 [Evidence chain guide and field definitions](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/main/docs/PR-EVIDENCE.md#versioned-evidence-chains)
 
 [Technical guide and diagram](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/main/docs/PR-EVIDENCE.md) · [Verified GitHub Actions example](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/actions/runs/46597915874)
+
+
+## Optional mutation testing
+
+The [optional mutation-testing pilot](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki/Optional-Mutation-Testing) adds an advisory observation outside the existing verdict. A timeout or an unverified mutation report is never treated as proof.
