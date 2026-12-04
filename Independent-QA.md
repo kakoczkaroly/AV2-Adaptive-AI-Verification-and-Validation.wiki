@@ -16,3 +16,7 @@ An escaped defect, a misleading hold, a new requirement or repeated flaky result
 **Confirmation and regression are different obligations.** Confirmation reruns the original failure. Regression checks that things that already worked still do. Run targeted checks for each meaningful delta; widen on shared interfaces, unclear impact or changes to fixtures, policy or dependencies. Slow journey tests can run in parallel without allowing an affected release to skip required evidence.
 
 [Methodology](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/main/docs/METHODOLOGY.md) · [Proposal challenge rules](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/main/docs/PROPOSAL-CHALLENGE.md) · [Wiki home](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki)
+
+## Optional mutation testing
+
+The [optional mutation-testing exercise](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki/Optional-Mutation-Testing) shows a reviewed requirement-to-source mapping and compares the old and new suite on the same business logic. Preserve independently reviewed historical faults in addition to generated mutations.
