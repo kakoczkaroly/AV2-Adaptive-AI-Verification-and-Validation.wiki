@@ -35,3 +35,7 @@ node framework/cli.mjs av2-policy.json av2-packet.json
 The trusted policy pins contract, suite, source and expected checks; the packet describes the candidate and an independent report. Exit codes: **0** eligible, **2** hold, **1** invalid invocation or unreadable/invalid input file. The sample checks that the source label matches but cannot authenticate who produced it.
 
 [Framework reference](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/main/framework/README.md) · [CDEvents walkthrough](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/main/docs/CDEVENTS-EXPERIMENT.md) · [Wiki home](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki)
+
+## Optional mutation testing
+
+The [optional mutation-testing pilot](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/wiki/Optional-Mutation-Testing) uses a real StrykerJS run to check whether the six-guest boundary test detects a deliberate fault. AV² can run the same example without any npm installation.
