@@ -20,6 +20,10 @@ node --test tests/assurance.test.mjs tests/cdevents.test.mjs
 
 The demo's fixtures are fictional. Use them to reproduce gate and regression behaviour, not to claim production effectiveness. The examples use public code and no secret keys. Don't feed real customer records or arbitrary external packets into this demo.
 
+## Compare local context retrieval (draft pilot)
+
+The [agentic retrieval trial](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/pull/31) compares fixed excerpts, exact text matching and bounded, model-directed retrieval. It is an opt-in draft, not a change to the default or to a CI gate. The model can ask for approved, revision-pinned ranges, but an independent check still decides whether the evidence is sufficient. See the [experiment and promotion criteria](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/a0a3b950354540a3ed593d6dbcd31c3b28162879/experiments/agentic-context/README.md#promotion-criteria).
+
 ## Try the CLI packet interface
 
 ```sh
