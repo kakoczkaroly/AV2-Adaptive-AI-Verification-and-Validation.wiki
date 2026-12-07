@@ -6,6 +6,10 @@
 
 **One completed turn is one release increment, not a chain of six phases.** Within each turn the team challenges the proposal, defines a small change, implements and checks it in parallel, decides whether to release, and observes the result. A failed attempt stays in the same turn. Observation from earlier releases can inform several turns already in progress.
 
+## Architecture at a glance
+
+[Animated double helix (HU)](https://kakoczkaroly.github.io/AV2-Adaptive-AI-Verification-and-Validation/architecture-hu.html) · [Static system diagram (HU)](https://kakoczkaroly.github.io/AV2-Adaptive-AI-Verification-and-Validation/rendszerabra-hu.html) · [Code-level design (EN)](https://kakoczkaroly.github.io/AV2-Adaptive-AI-Verification-and-Validation/low-level-design-en.html#code-architecture) · [Kódszintű műszaki terv (HU)](https://kakoczkaroly.github.io/AV2-Adaptive-AI-Verification-and-Validation/low-level-design-hu.html#code-architecture)
+
 ## Read the handbook
 
 | Page | Start here if… |
@@ -19,7 +23,7 @@
 
 ## Prototype status
 
-The repository runs a local policy and evidence evaluator, QA-suite replay, and a CDEvents adapter experiment. These are reproducible examples, not a production deployment system. The PR evidence summary on main adds a read-only, criterion-by-criterion view for current CI runs. Live AI evaluation, authenticated production connectors and enforcement in a real CI/CD pipeline are not shipped by this prototype.
+The repository runs a local policy and evidence evaluator, QA-suite replay, and a CDEvents adapter experiment. These are reproducible examples, not a production deployment system. The PR evidence summary on main adds a read-only, criterion-by-criterion view for current CI runs. Hosted GitHub Actions and Azure DevOps pilots produced scoped advisory results. Jira/Xray remains fixture-tested. The public evidence evaluator is deterministic; it does not require an AI model and does not enforce production release decisions.
 
 - [Repository docs](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/main/docs/README.md) are the versioned technical reference. The Wiki explains how the pieces fit together.
 - [Visual demos](https://github.com/kakoczkaroly/AV2-Adaptive-AI-Verification-and-Validation/blob/main/demos/README.md) show both several release turns and the detail inside a single turn.
