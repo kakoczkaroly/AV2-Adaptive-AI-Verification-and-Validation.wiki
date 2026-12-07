@@ -1,3 +1,9 @@
+## What runs today
+
+[Code-level design (EN)](https://kakoczkaroly.github.io/AV2-Adaptive-AI-Verification-and-Validation/low-level-design-en.html#code-architecture) · [Kódszintű műszaki terv (HU)](https://kakoczkaroly.github.io/AV2-Adaptive-AI-Verification-and-Validation/low-level-design-hu.html#code-architecture)
+
+The code-level diagram covers Node.js 22+ and JavaScript ESM, the optional Git trace compiler, CI/provider inputs, and JSON/Markdown report output. The current CLI evaluates evidence from existing test runners; it does not execute those tests, require a language model, or authorize release. The orchestrator and rollout components described below are **design targets**, not shipped services.
+
 ## Put an assurance layer around tools you already trust
 
 | Responsibility | Inputs → outputs | Authority boundary |
